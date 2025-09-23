@@ -15,7 +15,7 @@ export default function NavBar() {
               <img 
                 className="h-12 sm:h-16 md:h-20 lg:h-24 w-auto transition-transform duration-300 group-hover:scale-105 drop-shadow-lg" 
                 src="/logoNav.png" 
-                alt="Alba MX Solutions" 
+                alt="Alba Solutions" 
               />
               <div className="absolute inset-0 bg-gradient-to-r from-blue-400/20 to-purple-400/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
             </div>

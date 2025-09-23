@@ -20,7 +20,7 @@ export default function Contact() {
   const handleSubmit = (e) => {
     e.preventDefault()
     // Crear mensaje para WhatsApp
-    const whatsappMessage = `¡Hola! Me interesa trabajar con Alba MX Solutions.
+    const whatsappMessage = `¡Hola! Me interesa trabajar con Alba Solutions.
 
 *Mis datos:*
 - Nombre: ${formData.name}

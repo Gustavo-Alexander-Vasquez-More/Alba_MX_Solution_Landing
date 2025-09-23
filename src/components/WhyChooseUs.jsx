@@ -8,7 +8,7 @@ export default function WhyChooseUs() {
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">
             ¿Por qué elegir
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400"> Alba MX Solutions?</span>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400"> Alba Solutions?</span>
           </h2>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto">
             Más que una empresa de desarrollo, somos tu socio tecnológico. 

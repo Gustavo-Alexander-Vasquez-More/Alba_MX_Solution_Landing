@@ -2,7 +2,7 @@ import React from 'react'
 
 export default function Hero() {
   return (
-    <section id="inicio" className="relative min-h-screen bg-gradient-to-br from-[#051637] via-[#0a2351] to-[#0f346b] overflow-hidden">
+    <section id="inicio" className="relative min-h-screen bg-gradient-to-br lg:py-0 py-8 from-[#051637] via-[#0a2351] to-[#0f346b] overflow-hidden">
       {/* Background Elements */}
       <div className="absolute inset-0">
         <div className="absolute top-20 left-10 w-72 h-72 bg-blue-400/10 rounded-full blur-3xl"></div>
@@ -17,11 +17,6 @@ export default function Hero() {
             
             {/* Left Column - Text Content */}
             <div className="text-center lg:text-left">
-              <div className="mb-6">
-                <span className="inline-block px-4 py-2 bg-blue-600/20 text-blue-300 rounded-full text-sm font-medium border border-blue-500/30">
-                  🚀 Soluciones Informáticas Profesionales
-                </span>
-              </div>
               
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
                 Transformamos tus 

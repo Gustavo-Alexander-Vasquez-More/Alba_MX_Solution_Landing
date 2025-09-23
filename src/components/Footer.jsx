@@ -14,11 +14,11 @@ export default function Footer() {
                 <img 
                   className="mr-4 w-[20%]" 
                   src="/logo.png" 
-                  alt="Alba MX Solutions" 
+                  alt="Alba Solutions" 
                 />
               </div>
               <p className="text-gray-300 mb-4 leading-relaxed">
-                Alba MX Solutions - Soluciones tecnológicas innovadoras para impulsar tu negocio. 
+                Alba Solutions - Soluciones tecnológicas innovadoras para impulsar tu negocio. 
                 Comprometidos con la excelencia y la satisfacción de nuestros clientes.
               </p>
               <div className="flex space-x-4">
@@ -104,7 +104,7 @@ export default function Footer() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
             <div className="flex flex-col md:flex-row justify-between items-center">
               <p className="text-gray-400 text-sm">
-                © 2025 Alba MX Solutions. Todos los derechos reservados.
+                © 2025 Alba Solutions. Todos los derechos reservados.
               </p>
               <div className="flex space-x-6 mt-2 md:mt-0">
                 <button 
@@ -142,7 +142,7 @@ export default function Footer() {
                 <div>
                   <h3 className="text-lg font-semibold text-gray-900 mb-3">🔒 Tu privacidad es nuestra prioridad</h3>
                   <p className="leading-relaxed">
-                    En Alba MX Solutions respetamos completamente tu privacidad. Esta política explica de manera 
+                    En Alba Solutions respetamos completamente tu privacidad. Esta política explica de manera 
                     clara y transparente cómo manejamos tu información.
                   </p>
                 </div>
