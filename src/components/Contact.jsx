@@ -65,7 +65,7 @@ ${formData.message}
               </h3>
               <p className="text-lg text-gray-600 mb-8">
                 Preferimos una conversación real antes que un formulario frío. 
-                Contáctanos por tu medio favorito y platicamos sobre lo que necesitas.
+                Contáctanos por tu medio favorito y platiquemos sobre lo que necesitas.
               </p>
             </div>
 
@@ -135,29 +135,6 @@ ${formData.message}
                   <p className="text-sm text-gray-500 mt-1">*Respuesta garantizada en menos de 24 horas</p>
                 </div>
               </div>
-
-            </div>
-
-            {/* Quick Actions */}
-            <div className="bg-gradient-to-r from-[#051637] to-[#0a2351] rounded-xl p-6 text-white">
-              <h4 className="font-bold text-lg mb-3">¿Necesitas algo urgente?</h4>
-              <p className="text-gray-300 mb-4">Para proyectos con fechas límite ajustadas, contáctanos directamente.</p>
-              <div className="flex flex-col sm:flex-row gap-3">
-                <a 
-                  href="https://wa.me/529981234567?text=¡Hola!%20Tengo%20un%20proyecto%20urgente.%20¿Pueden%20ayudarme?"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg font-medium text-center transition-colors duration-300"
-                >
-                  WhatsApp Urgente
-                </a>
-                <a 
-                  href="tel:+529981234567"
-                  className="bg-white/20 hover:bg-white/30 text-white px-4 py-2 rounded-lg font-medium text-center transition-colors duration-300"
-                >
-                  Llamar ahora
-                </a>
-              </div>
             </div>
           </div>
 
@@ -219,53 +196,6 @@ ${formData.message}
                 </div>
               </div>
 
-              {/* Project Type */}
-              <div>
-                <label htmlFor="projectType" className="block text-sm font-medium text-gray-700 mb-2">
-                  Tipo de proyecto *
-                </label>
-                <select
-                  id="projectType"
-                  name="projectType"
-                  required
-                  value={formData.projectType}
-                  onChange={handleChange}
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors duration-300"
-                >
-                  <option value="">Selecciona una opción</option>
-                  <option value="Landing Page">Landing Page/Sitio Web</option>
-                  <option value="Sistema Personalizado">Sistema Personalizado</option>
-                  <option value="Sistema Listo">Sistema Listo para Usar</option>
-                  <option value="E-commerce">Tienda en Línea</option>
-                  <option value="Aplicación Web">Aplicación Web</option>
-                  <option value="Mantenimiento">Mantenimiento/Soporte</option>
-                  <option value="Consultoría">Consultoría Tecnológica</option>
-                  <option value="Otro">Otro</option>
-                </select>
-              </div>
-
-              {/* Budget */}
-              <div>
-                <label htmlFor="budget" className="block text-sm font-medium text-gray-700 mb-2">
-                  Presupuesto estimado
-                </label>
-                <select
-                  id="budget"
-                  name="budget"
-                  value={formData.budget}
-                  onChange={handleChange}
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors duration-300"
-                >
-                  <option value="">Selecciona un rango (opcional)</option>
-                  <option value="$5,000 - $15,000 MXN">$5,000 - $15,000 MXN</option>
-                  <option value="$15,000 - $30,000 MXN">$15,000 - $30,000 MXN</option>
-                  <option value="$30,000 - $50,000 MXN">$30,000 - $50,000 MXN</option>
-                  <option value="$50,000 - $100,000 MXN">$50,000 - $100,000 MXN</option>
-                  <option value="Más de $100,000 MXN">Más de $100,000 MXN</option>
-                  <option value="Por definir">Por definir</option>
-                </select>
-              </div>
-
               {/* Message */}
               <div>
                 <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-2">
@@ -290,49 +220,9 @@ ${formData.message}
               >
                 Enviar por WhatsApp 🚀
               </button>
-
-              <p className="text-sm text-gray-500 text-center">
-                Al enviar este formulario, tus datos se compartirán directamente por WhatsApp. 
-                No almacenamos información personal.
-              </p>
             </form>
           </div>
-
         </div>
-
-        {/* Trust Indicators */}
-        <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div className="text-center">
-            <div className="w-16 h-16 bg-green-100 rounded-full mx-auto mb-4 flex items-center justify-center">
-              <svg className="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
-              </svg>
-            </div>
-            <h4 className="font-semibold text-gray-900 mb-2">Respuesta Garantizada</h4>
-            <p className="text-gray-600">Te respondemos en menos de 24 horas, incluso los fines de semana.</p>
-          </div>
-
-          <div className="text-center">
-            <div className="w-16 h-16 bg-blue-100 rounded-full mx-auto mb-4 flex items-center justify-center">
-              <svg className="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
-              </svg>
-            </div>
-            <h4 className="font-semibold text-gray-900 mb-2">100% Confidencial</h4>
-            <p className="text-gray-600">Tu información y tu proyecto están completamente seguros con nosotros.</p>
-          </div>
-
-          <div className="text-center">
-            <div className="w-16 h-16 bg-purple-100 rounded-full mx-auto mb-4 flex items-center justify-center">
-              <svg className="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z"/>
-              </svg>
-            </div>
-            <h4 className="font-semibold text-gray-900 mb-2">Cotización Rápida</h4>
-            <p className="text-gray-600">Recibe una cotización personalizada en tu primera conversación.</p>
-          </div>
-        </div>
-
       </div>
     </section>
   )

@@ -24,7 +24,7 @@ export default function ProjectShowCase() {
             {/* Image */}
             <div className="mb-6 rounded-xl overflow-hidden">
               <img 
-                src="/projects/sistema-rifas.jpg" 
+                src="/rifatela.png" 
                 alt="Sistema de Rifas" 
                 className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
               />
@@ -37,15 +37,15 @@ export default function ProjectShowCase() {
                 </svg>
               </div>
               <span className="inline-block px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm font-medium mb-4">
-                ✨ Sistema Listo para Vender
+                💳 Sistema por Suscripción
               </span>
             </div>
             
-            <h3 className="text-2xl font-bold text-gray-900 mb-4">Sistema de Rifas</h3>
+            <h3 className="text-2xl font-bold text-gray-900 mb-4">Sistema de Sorteos Online</h3>
             <p className="text-gray-600 mb-6 leading-relaxed">
-              Sistema completo para gestionar tus propios sorteos online. Incluye un panel administrativo 
-              y configuración básica del sistema. También cuenta con compra de boletos y un sorteador 
-              aleatorio.
+              Sistema completo para gestionar tus propios sorteos online con suscripción mensual. 
+              Incluye panel administrativo, configuración del sistema, compra de boletos y sorteador 
+              aleatorio. Paga solo por el tiempo que lo uses.
             </p>
             
             <div className="space-y-3 mb-6">
@@ -65,7 +65,7 @@ export default function ProjectShowCase() {
                 <svg className="w-4 h-4 text-green-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"/>
                 </svg>
-                Sorteador aleatorio automático
+                Suscripción mensual accesible
               </div>
             </div>
             
@@ -73,9 +73,9 @@ export default function ProjectShowCase() {
               <button className="flex-1 bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-700 hover:to-emerald-700 text-white py-3 px-4 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105">
                 Ver Demo
               </button>
-              <button className="px-4 py-3 border border-green-600 text-green-600 hover:bg-green-600 hover:text-white rounded-lg font-semibold transition-all duration-300">
-                Comprar
-              </button>
+              <a href="#contacto" className="px-4 py-3 border border-green-600 text-green-600 hover:bg-green-600 hover:text-white rounded-lg font-semibold transition-all duration-300 text-center">
+                Solicitar
+              </a>
             </div>
           </div>
 
@@ -133,9 +133,9 @@ export default function ProjectShowCase() {
               <a target='_blank' href='http://xicalango.com' className="flex-1 bg-gradient-to-r text-center justify-center items-center from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white py-3 px-4 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105">
                 Ver Sitio
               </a>
-              <button className="px-4 py-3 border border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white rounded-lg font-semibold transition-all duration-300">
+              <a href="#contacto" className="px-4 py-3 border border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white rounded-lg font-semibold transition-all duration-300 text-center">
                 Solicitar Similar
-              </button>
+              </a>
             </div>
           </div>
 
@@ -193,9 +193,9 @@ export default function ProjectShowCase() {
               <a target='_blank' href='http://rentamecarmen.com.mx' className="flex-1 text-center items-center justify-center bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white py-3 px-4 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105">
                 Ver Sitio
               </a>
-              <button className="px-4 py-3 border border-purple-600 text-purple-600 hover:bg-purple-600 hover:text-white rounded-lg font-semibold transition-all duration-300">
+              <a href="#contacto" className="px-4 py-3 border border-purple-600 text-purple-600 hover:bg-purple-600 hover:text-white rounded-lg font-semibold transition-all duration-300 text-center">
                 Solicitar Similar
-              </button>
+              </a>
             </div>
           </div>
 
@@ -206,9 +206,9 @@ export default function ProjectShowCase() {
           <p className="text-lg text-gray-600 mb-6">
             ¿Te gustó alguno de nuestros proyectos? ¿Necesitas algo similar?
           </p>
-          <button className="bg-gradient-to-r from-[#051637] to-blue-700 hover:from-[#041426] hover:to-blue-800 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl">
+          <a href="#contacto" className="inline-block bg-gradient-to-r from-[#051637] to-blue-700 hover:from-[#041426] hover:to-blue-800 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl">
             Hablemos de tu proyecto
-          </button>
+          </a>
         </div>
       </div>
     </section>

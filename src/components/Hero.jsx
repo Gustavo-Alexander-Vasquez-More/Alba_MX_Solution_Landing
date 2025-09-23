@@ -53,22 +53,6 @@ export default function Hero() {
                   Ver servicios
                 </a>
               </div>
-
-              {/* Stats */}
-              <div className="grid grid-cols-3 gap-8 pt-8 border-t border-blue-800/30">
-                <div className="text-center">
-                  <div className="text-3xl font-bold text-white mb-2">100%</div>
-                  <div className="text-gray-400 text-sm">Te escuchamos</div>
-                </div>
-                <div className="text-center">
-                  <div className="text-3xl font-bold text-white mb-2">360°</div>
-                  <div className="text-gray-400 text-sm">Contigo siempre</div>
-                </div>
-                <div className="text-center">
-                  <div className="text-3xl font-bold text-white mb-2">24/7</div>
-                  <div className="text-gray-400 text-sm">A tu disposición</div>
-                </div>
-              </div>
             </div>
 
             {/* Right Column - Visual Elements */}
